@@ -34,7 +34,7 @@ Each chain closes with a cause-effect graph showing causes C, intermediate state
 
 ### 7.3.4 Cases, results, and analysis
 
-Cases trace back to rule numbers and close on a total count. cql's AI chain has 5 rules → 6 integration cases plus 9 boundary cases = 15. wyk's `saveBlocks` chain has the same 6 + 9 structure and adds a real automated result: `SaveBlocksBlackBoxTest` runs 47 cases with 0 failures and 0 errors. dyy's Career risk design has 5 rule cases (including the 400 path) plus 6 boundary cases = 11, backed by 3 JUnit tests (`marksApplicantFeesAsHighRisk`, `keepsTransparentRecruitmentLowRisk`, `treatsYoungSmallCompanyAsContextRatherThanAutomaticHighRisk`). myz's login design has 5 rule cases plus 8 boundary cases = 13. wyc's academic design has 32 JUnit cases across 6 test classes (Paper 15, Research 5, Patent 12), all passing, with exception paths honestly marked as "code-path review" or "to be tested" rather than automated passes.
+Cases trace back to rule numbers and close on a total count. cql's AI chain has 5 rules → 6 integration cases plus 9 boundary cases = 15. wyk's `saveBlocks` chain has the same 6 + 9 structure; its 47-case set is a design record, and no `saveBlocks` test class exists under `src/test`, so the chain stays at the test-design evidence level. dyy's Career risk design has 5 rule cases (including the 400 path) plus 6 boundary cases = 11, backed by 3 JUnit tests (`marksApplicantFeesAsHighRisk`, `keepsTransparentRecruitmentLowRisk`, `treatsYoungSmallCompanyAsContextRatherThanAutomaticHighRisk`). myz's login design has 5 rule cases plus 8 boundary cases = 13. wyc's academic design has 32 JUnit cases across 6 test classes (Paper 15, Research 5, Patent 12), all passing, with exception paths honestly marked as "code-path review" or "to be tested" rather than automated passes.
 
 The black-box designs exposed real risks: the unauthenticated request path (IT-AI-02), the snake_case contract break (IT-AI-06), the degradation message that never reaches the user (D-05), and the task-progress boundary gap (D-01, corrected in Section 7.8). These are logged as defects and exit criteria for Sprint 3.
 
@@ -64,7 +64,7 @@ The black-box designs exposed real risks: the unauthenticated request path (IT-A
 
 ![myz decision table, simplification and closure check](figures/fig_myz_bb_decision.png)
 
-**wyk — `saveBlocks` chain.** Equivalence classes `(1)–(17)` → boundary value sets under the single-fault assumption → `2⁴ = 16` rules simplified to 5 with the same closure → cause-effect graph → the same 6 + 9 case structure, with `SaveBlocksBlackBoxTest` running 47 cases with 0 failures and 0 errors.
+**wyk — `saveBlocks` chain.** Equivalence classes `(1)–(17)` → boundary value sets under the single-fault assumption → `2⁴ = 16` rules simplified to 5 with the same closure → cause-effect graph → the same 6 + 9 case structure, with a 47-case design set that remains test-design evidence.
 
 ![wyk equivalence classes](figures/fig_wyk_bb_equivalence.png)
 

@@ -26,7 +26,7 @@ This section follows the evidence boundary stated in Section 7.1. Coverage is re
 
 ![dyy white-box N-S chart](figures/fig_dyy_wb_ns.png)
 
-**myz — `ProgressAdjuster.decide` (N=7, E=11, P=5, `V(G)=6`).** CFG → 7×7 graph matrix with edges `a–k` → six coverage levels, including the masking effect in short-circuit decisions → seven-column case table → 6 basis paths → N-S minimum of 6 → closing statement. A recorded JUnit run gives 16/0/0.
+**myz — `ProgressAdjuster.decide` (N=7, E=11, P=5, `V(G)=6`).** CFG → 7×7 graph matrix with edges `a–k` → six coverage levels, including the masking effect in short-circuit decisions → seven-column case table → 6 basis paths → N-S minimum of 6 → closing statement. The design records 16 cases; `ProgressAdjuster` has no test class under `src/test`, so this is test-design evidence rather than an automated result.
 
 ![myz white-box graph matrix](figures/fig_myz_wb_matrix.png)
 
